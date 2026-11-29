@@ -1,0 +1,4 @@
+interface:
+  display_name: "自然语言 HFSS 天线设计"
+  short_description: "一次输入需求，自动建模、求解并交付 HFSS 工程与真实结果"
+  default_prompt: "使用 $hfss-antenna-design，根据我一次输入的天线需求自动补全规格、生成真实 HFSS 工程、完成求解和有预算的必要调谐，交付工程、真实结果图及逐项验收结论；说明默认假设和未完成项。"
